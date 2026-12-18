@@ -1,28 +1,23 @@
+## hey, i'm Riandra 👋
 
-<br><br>
-<div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDV1dWoxMnhjNWljMWFqdGZ1aTZqOGxycGllc3NqOGxuMWVsNjV0bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/F8Df20x5o1ZwQ/giphy.gif" width="650" alt="Anime GIF" />
-</div>
+**Full-stack developer** building practical web apps. Currently focused on backend architecture, IoT automation, and sustainable tech.
 
-<br><br>
+### What I'm working on
+- **[DropOil](https://github.com/Mccarty666/dropoil)** — Waste oil collection system for Tangerang Selatan. Laravel + Tailwind, IoT-driven workflow, designed for 40+ concurrent users. Live demo ready.
+- **[Weagle Logistics](https://github.com/Mccarty666)** — Logistics platform (design system + components).
+- Misc experiments in Python, ML, and infrastructure.
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,bootstrap,python,pytorch,mysql,docker,ubuntu,vscode,github&perline=7" alt="Tech Stack" />
-  </a>
-</div>
+### Stack
+PHP • Laravel • JavaScript • React • Python • Tailwind • SQLite • PostgreSQL • Docker • Git
 
-<br>
+### By the numbers
+- **24 contributions** this month
+- Real projects, not toy repos
+- Prefer shipping over perfecting
 
-<br>
+### Let's connect
+[LinkedIn](https://linkedin.com/in/riandrafajar) • [Email](mailto:riandrafajarr@gmail.com) • [GitHub](https://github.com/Mccarty666)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mccarty666/Mccarty666/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mccarty666/Mccarty666/output/snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/Mccarty666/Mccarty666/output/snake.svg" width="100%" />
-  </picture>
+---
 
-  <br><br>
-
-</div>
+*Currently available for contract/freelance work on backend systems, full-stack web apps, and IoT integration.*
