@@ -6,7 +6,7 @@
 ---
 
 <div align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDV1dWoxMnhjNWljMWFqdGZ1aTZqOGxycGllc3NqOGxuMWVsNjV0bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpG1tE2Yg/giphy.gif" width="300" />
 </div>
 
 <div align="center" style="margin-top: 20px;">
