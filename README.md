@@ -11,10 +11,12 @@
 
 <div align="center" style="margin-top: 20px;">
   <code><img height="24" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white"></code>
+  <code><img height="24" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"></code>
   <code><img height="24" src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white"></code>
   <code><img height="24" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white"></code>
   <code><img height="24" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"></code>
   <code><img height="24" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white"></code>
+  <code><img height="24" src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white"></code>
 </div>
 
 ---
