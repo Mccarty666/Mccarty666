@@ -81,4 +81,4 @@
 
 ---
 
-*last updated: December 2026*
+*last updated: December 22, 2026*
