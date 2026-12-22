@@ -50,11 +50,3 @@
   <img src="assets/head-activity.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mccarty666/Mccarty666/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mccarty666/Mccarty666/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/Mccarty666/Mccarty666/output/snake.svg" width="100%" alt="" />
-  </picture>
-</p>
-
