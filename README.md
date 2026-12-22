@@ -43,38 +43,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/head-projects.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mccarty666/tubememo"><img src="assets/card-01.svg" width="100%" alt="" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mccarty666/smartlocker"><img src="assets/card-02.svg" width="100%" alt="" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mccarty666/spambuster-nlp"><img src="assets/card-03.svg" width="100%" alt="" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mccarty666/blackjack"><img src="assets/card-04.svg" width="100%" alt="" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mccarty666/people-counting-yolo11"><img src="assets/card-05.svg" width="100%" alt="" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mccarty666/temudokter"><img src="assets/card-06.svg" width="100%" alt="" /></a>
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
   <img src="assets/head-activity.svg" width="100%" alt="" />
 </p>
 
