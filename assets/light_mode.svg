@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1186" height="536" viewBox="0 0 1186 536" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="15px" role="img" aria-label="Riandra Fajar Putra Pratama - developer profile card">
+<style>
+text, tspan { white-space: pre; }
+.key { fill: #953800; }
+.value { fill: #0a3069; }
+.addColor { fill: #1a7f37; }
+.delColor { fill: #cf222e; }
+.cc { fill: #8c959f; }
+</style>
+<rect x="0.5" y="0.5" width="1185" height="535" rx="15" fill="#ffffff" stroke="#d0d7de"/>
+<text x="18" y="28" fill="#1f2328" class="ascii">
+<tspan x="18" y="28">                 .:---::..</tspan>
+<tspan x="18" y="47">               =+*####**=:.</tspan>
+<tspan x="18" y="66">             =#%%%%%%@@@%#***+=-.</tspan>
+<tspan x="18" y="85">           =#%%@@%##%@@@@@@@@%#**=.</tspan>
+<tspan x="18" y="104">         -*%%%@@@%##%@@@@@@@@@@#***:</tspan>
+<tspan x="18" y="123">       :*@@@@@@@@%#**#%%%%%*+*#%%###-</tspan>
+<tspan x="18" y="142">      =%@@@@@@@%%%%####**++====#@@@@#-</tspan>
+<tspan x="18" y="161">      %@@@@@@@%#*+=--=-==--====+*%@@%+</tspan>
+<tspan x="18" y="180">      *@%@@%+=---::::--:--:::-=++*@%=</tspan>
+<tspan x="18" y="199">      :%@%*=-===++=-....:=*#*++**=#+</tspan>
+<tspan x="18" y="218">       -%%+-==:..=**=-:-*%#*==+==++:</tspan>
+<tspan x="18" y="237">       .:#+--+##%%+#+-.-#*++%##*==+#:</tspan>
+<tspan x="18" y="256">       -===----====---..=+-:--::-==*:</tspan>
+<tspan x="18" y="275">       .-++=-...::::--.:=+-::::::-+*</tspan>
+<tspan x="18" y="294">        :=*=-:....:=++==***..::--=**</tspan>
+<tspan x="18" y="313">         =*+=::....:----++-::::-=+*=</tspan>
+<tspan x="18" y="332">         .-+=-::::+*****#%%*----+*-</tspan>
+<tspan x="18" y="351">           -+=-:-=***=--=*#+=--=*+</tspan>
+<tspan x="18" y="370">            =*+=------====-===+*+</tspan>
+<tspan x="18" y="389">           --#%#*+=-:....:-=+*###-</tspan>
+<tspan x="18" y="408">       --=** +##%##*=====++*##%@#-%*+==:</tspan>
+<tspan x="18" y="427">:=+*%@@@%%%+  -==*%%%#####%%%%%+.=@#%@@@%#*+</tspan>
+<tspan x="18" y="446">%%%%@@@%%%%*. -:.:--+*####****-.:#%##%@%@@%%</tspan>
+<tspan x="18" y="465">##%%%@%%%%%#.*-..  ==---=++*+-+-=@%%#%@@%%##</tspan>
+<tspan x="18" y="484">####%%%###%%--.    .:-*##+=-==:.*@%%%%%#####</tspan>
+<tspan x="18" y="503">##########%%+         .-:::-.   *%%%########</tspan>
+</text>
+<text x="448" y="28" fill="#1f2328">
+<tspan x="448" y="28"><tspan x="448">riandra@upj</tspan><tspan class="cc"> --------------------------------------------------------------------</tspan></tspan>
+<tspan x="448" y="47"><tspan x="448" class="cc">. </tspan><tspan class="key">OS</tspan><tspan class="cc">:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">Windows, Linux, Android</tspan></tspan>
+<tspan x="448" y="66"><tspan x="448" class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan class="cc">:</tspan><tspan class="cc"> ..................... </tspan><tspan class="value">1 year, 7 months on GitHub</tspan></tspan>
+<tspan x="448" y="85"><tspan x="448" class="cc">. </tspan><tspan class="key">Host</tspan><tspan class="cc">:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">Universitas Pembangunan Jaya</tspan></tspan>
+<tspan x="448" y="104"><tspan x="448" class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc">:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">Full-Stack Developer</tspan></tspan>
+<tspan x="448" y="123"><tspan x="448" class="cc">. </tspan><tspan class="key">Stack</tspan><tspan class="cc">:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">Laravel, React, TypeScript, Python</tspan></tspan>
+<tspan x="448" y="142"><tspan x="448" class="cc">.</tspan></tspan>
+<tspan x="448" y="161"><tspan x="448" class="cc">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="cc">:</tspan><tspan class="cc"> ...... </tspan><tspan class="value">TypeScript, PHP, JavaScript, Python</tspan></tspan>
+<tspan x="448" y="180"><tspan x="448" class="cc">. </tspan><tspan class="key">Languages.Frameworks</tspan><tspan class="cc">:</tspan><tspan class="cc"> ....... </tspan><tspan class="value">React, Laravel, Tailwind, MySQL, SQLite</tspan></tspan>
+<tspan x="448" y="199"><tspan x="448" class="cc">. </tspan><tspan class="key">Languages.Human</tspan><tspan class="cc">:</tspan><tspan class="cc"> ............ </tspan><tspan class="value">Indonesian, English</tspan></tspan>
+<tspan x="448" y="218"><tspan x="448" class="cc">.</tspan></tspan>
+<tspan x="448" y="237"><tspan x="448" class="cc">. </tspan><tspan class="key">Hobbies</tspan><tspan class="cc">:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">Side projects, IoT, AI experiments</tspan></tspan>
+<tspan x="448" y="256"><tspan x="448" class="cc">.</tspan></tspan>
+<tspan x="448" y="275"><tspan x="448">- Contact </tspan><tspan class="cc">----------------------------------------------------------------------</tspan></tspan>
+<tspan x="448" y="294"><tspan x="448" class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="cc">:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">riandrafajarr@gmail.com</tspan></tspan>
+<tspan x="448" y="313"><tspan x="448" class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="cc">:</tspan><tspan class="cc"> ................... </tspan><tspan class="value">riandrafajar</tspan></tspan>
+<tspan x="448" y="332"><tspan x="448" class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan class="cc">:</tspan><tspan class="cc"> ..................... </tspan><tspan class="value">Mccarty666</tspan></tspan>
+<tspan x="448" y="351"><tspan x="448" class="cc">.</tspan></tspan>
+<tspan x="448" y="370"><tspan x="448">- GitHub Stats </tspan><tspan class="cc">-----------------------------------------------------------------</tspan></tspan>
+<tspan x="448" y="389"><tspan x="448" class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="cc">:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">11 public | Followers: 1</tspan></tspan>
+<tspan x="448" y="408"><tspan x="448" class="cc">. </tspan><tspan class="key">Commits</tspan><tspan class="cc">:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">112 | Stars: 0</tspan></tspan>
+<tspan x="448" y="427"><tspan x="448" class="cc">. </tspan><tspan class="key">Top languages</tspan><tspan class="cc">:</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Blade, TypeScript, PHP, JavaScript, Python</tspan></tspan>
+<tspan x="448" y="446"><tspan x="448" class="cc">. </tspan><tspan class="key">Status</tspan><tspan class="cc">:</tspan><tspan class="cc"> ..................... </tspan><tspan class="addColor">open for freelance &amp; contract work</tspan></tspan>
+<tspan x="448" y="465"><tspan x="448" class="cc">.</tspan></tspan>
+<tspan x="448" y="484"><tspan x="448" class="cc">. </tspan><tspan class="key">Projects</tspan><tspan class="cc">:</tspan><tspan class="cc"> ................... </tspan><tspan class="value">tubememo | smartlocker | spambuster-nlp</tspan></tspan>
+</text>
+</svg>
