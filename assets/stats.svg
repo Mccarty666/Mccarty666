@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" role="img" aria-label="GitHub stats: 11 public repositories, 7 languages, 6 featured projects, since 2025">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0c1426"/>
+      <stop offset="1" stop-color="#080d1a"/>
+    </linearGradient>
+    <linearGradient id="edge1" x1="0" y1="0" x2="280" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge2" x1="0" y1="0" x2="280" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge3" x1="0" y1="0" x2="280" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a855f7" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge4" x1="0" y1="0" x2="280" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4ade80" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- card 1 -->
+  <g>
+    <rect x="10" y="16" width="280" height="164" rx="20" fill="url(#cardBg)"/>
+    <rect x="10" y="16" width="280" height="164" rx="20" stroke="#1e293b"/>
+    <rect x="10" y="16" width="280" height="3" rx="1.5" fill="url(#edge1)"/>
+    <text x="34" y="56" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#818cf8">REPOSITORIES</text>
+    <text x="32" y="124" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#f8fafc">11</text>
+    <text x="34" y="154" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#64748b">public · shipping real things</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.2s" repeatCount="indefinite"/>
+      <circle cx="260" cy="50" r="4" fill="#818cf8"/>
+    </g>
+  </g>
+
+  <!-- card 2 -->
+  <g>
+    <rect x="310" y="16" width="280" height="164" rx="20" fill="url(#cardBg)"/>
+    <rect x="310" y="16" width="280" height="164" rx="20" stroke="#1e293b"/>
+    <rect x="310" y="16" width="280" height="3" rx="1.5" fill="url(#edge2)"/>
+    <text x="334" y="56" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#22d3ee">LANGUAGES</text>
+    <text x="332" y="124" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#f8fafc">7</text>
+    <text x="334" y="154" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#64748b">polyglot by necessity</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.6s" repeatCount="indefinite"/>
+      <circle cx="560" cy="50" r="4" fill="#22d3ee"/>
+    </g>
+  </g>
+
+  <!-- card 3 -->
+  <g>
+    <rect x="610" y="16" width="280" height="164" rx="20" fill="url(#cardBg)"/>
+    <rect x="610" y="16" width="280" height="164" rx="20" stroke="#1e293b"/>
+    <rect x="610" y="16" width="280" height="3" rx="1.5" fill="url(#edge3)"/>
+    <text x="634" y="56" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#c084fc">FEATURED</text>
+    <text x="632" y="124" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#f8fafc">6</text>
+    <text x="634" y="154" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#64748b">projects worth showing</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" repeatCount="indefinite"/>
+      <circle cx="860" cy="50" r="4" fill="#c084fc"/>
+    </g>
+  </g>
+
+  <!-- card 4 -->
+  <g>
+    <rect x="910" y="16" width="280" height="164" rx="20" fill="url(#cardBg)"/>
+    <rect x="910" y="16" width="280" height="164" rx="20" stroke="#1e293b"/>
+    <rect x="910" y="16" width="280" height="3" rx="1.5" fill="url(#edge4)"/>
+    <text x="934" y="56" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#4ade80">CODING SINCE</text>
+    <text x="932" y="124" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#f8fafc">2025</text>
+    <text x="934" y="154" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#64748b">always learning, always building</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.4s" repeatCount="indefinite"/>
+      <circle cx="1160" cy="50" r="4" fill="#4ade80"/>
+    </g>
+  </g>
+</svg>

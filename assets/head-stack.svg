@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" fill="none" role="img" aria-label="TOOLBOX">
+  <defs>
+    <linearGradient id="tg" x1="320" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818cf8"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="ll" x1="260.75" y1="0" x2="490.75" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="rl" x1="709.25" y1="0" x2="939.25" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity=".85"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="260.75" y1="40" x2="490.75" y2="40" stroke="url(#ll)" stroke-width="1.5"/>
+  <line x1="709.25" y1="40" x2="939.25" y2="40" stroke="url(#rl)" stroke-width="1.5"/>
+  <text x="600" y="50" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="6" fill="url(#tg)">TOOLBOX</text>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 490.75 40" to="360 490.75 40" dur="10s" repeatCount="indefinite"/>
+    <rect x="484.75" y="34" width="12" height="12" rx="2" fill="#0a1020" stroke="#22d3ee" stroke-width="1.5" transform="rotate(45 490.75 40)"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="360 709.25 40" to="0 709.25 40" dur="10s" repeatCount="indefinite"/>
+    <rect x="703.25" y="34" width="12" height="12" rx="2" fill="#0a1020" stroke="#c084fc" stroke-width="1.5" transform="rotate(45 709.25 40)"/>
+  </g>
+  <circle cx="274.75" cy="40" r="2.5" fill="#818cf8"/>
+  <circle cx="925.25" cy="40" r="2.5" fill="#c084fc"/>
+</svg>
